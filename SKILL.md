@@ -3,13 +3,14 @@ name: declaude
 description: |
   Use when editing or reviewing a technical or academic document (paper, spec, RFC,
   thesis, report, design doc, README) to strip the structural and rhetorical patterns
-  that mark text as AI-generated. Targets the tells that survive a normal grammar pass:
-  identical openers across related-work and limitations entries, tricolons, "X is not Y;
-  it is Z" reframes, thesis restated three times, abstracts that mirror the body, bolded
-  section-pointer outlines, compulsive caveating, fake-provisional framing, decorative
-  formalism over thin content, and answer-shaping like "one miss, two partials." Use when
-  someone says "remove AI tells", "this reads like AI wrote it", "de-slop this", "declaude
-  this", or asks to make a draft read like a human wrote it.
+  that mark text as machine-written. Targets the tells that survive a normal grammar pass:
+  related-work and limitations entries that all open the same way, lists of three, the "X
+  is not Y, it is Z" reframe, a thesis stated three times, abstracts that mirror the body,
+  bolded outlines that point at sections, reflexive hedging, provisional framing over
+  polished text, formal notation over thin content, and answers that open with a tally
+  ("one miss, two partials"). Use when someone says "remove AI tells", "this reads like AI
+  wrote it", "de-slop this", "declaude this", or asks to make a draft read as if a human
+  wrote it.
 license: MIT
 compatibility: claude-code opencode
 allowed-tools:
@@ -186,6 +187,12 @@ the original covered. Preserve the argument and the evidence.
 - Stacked concession-then-pivot connectives: "None of this is free, but...". Drop the
   ritual concession or make it carry real content.
 - High em-dash density as the default pause. Use commas, periods, and parentheses too.
+- Over-dependence on hyphenated compound modifiers — coining stacked nonce compounds as a
+  reflex: "fake-provisional framing", "section-pointer outline", "point-proving numbers",
+  "carryover-context tell", "reach-for-the-fancy-word". One or two are fine; a paragraph
+  thick with them is a tell. Recast as a short phrase or relative clause ("an outline that
+  points at sections", "numbers chosen to prove a point"). This is separate from em-dash
+  density above — the hyphen itself, not the dash.
 - Copula avoidance — "serves as", "stands as", "acts as" where "is" is meant. Use "is".
 - Present-participle "fake depth" tails: a clause closing on ", highlighting...",
   ", underscoring...", ", reflecting...", ", showcasing..." that restates the sentence as
@@ -240,6 +247,7 @@ When you have a draft, grep and eyeball for these high-signal markers:
 | "serves as" / "stands as" / "acts as" | Copula avoidance — should be "is" |
 | Same referent called model, framework, approach, system in turn | Elegant variation — pick one term |
 | "fold in" / "folded in" / "leverage" / "harness" / "delve" | Dressed-up verb for a commonplace one |
+| Stacked coined hyphen-compounds (fake-provisional, point-proving) | Over-dependence on hyphenated modifiers |
 
 ## Common mistakes when applying this skill
 
