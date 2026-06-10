@@ -148,6 +148,13 @@ the original covered. Preserve the argument and the evidence.
 
 ### 6. Word and punctuation level
 
+- Overused filler words that signal AI prose when they recur. Not a hard banlist — each is
+  fine once in the right place; the tell is reaching for them by reflex. Watch for:
+  *genuinely*, *honestly*, *caveat*, *harness*, *leverage*, *robust*, *seamless*,
+  *nuanced*, *crucial*, *delve*, *underscore*, *underpin*, *holistic*, *granular*,
+  *meaningful*, *notably*, *importantly*, *fundamentally*, *essentially*. When one shows up,
+  ask whether it carries information or just fills space; if it's filler, cut it or use the
+  plain specific word.
 - "genuine / genuinely" as an emphasis crutch. Cut or replace with something specific.
 - Vivid but content-free intensifiers: "apocalypse", "self-inflicted outage waiting for
   the first hiccup", "skyscraper next to huts". Replace with the actual magnitude.
