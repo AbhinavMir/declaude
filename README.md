@@ -66,3 +66,10 @@ substance.
   cut instead of blank-delete, plus a quick-scan grep/eyeball table and a common-mistakes
   section.
 - `README.md` — this file.
+
+## Credits
+
+The overused-word list in `SKILL.md` is seeded from
+[nanxstats/llm-cliches](https://github.com/nanxstats/llm-cliches) (MIT licensed) — its
+adjectives, nouns, and verbs catalogs of words that cluster in LLM-generated prose. Thanks
+to [@nanxstats](https://github.com/nanxstats) for compiling them.
