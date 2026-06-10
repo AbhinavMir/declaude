@@ -9,10 +9,6 @@ mirror the body, bolded section-pointer outlines, compulsive caveating, fake-pro
 framing, decorative formalism over thin content, and answer-shaping like "one miss, two
 partials."
 
-It complements two related skills rather than replacing them: `humanizer` handles
-vocabulary and punctuation tells, `formalizer` handles tone. `declaude` covers the
-structural layer those two leave alone.
-
 ## Installation
 
 ### Claude Code

@@ -95,6 +95,13 @@ the original covered. Preserve the argument and the evidence.
   weight and space; don't label its importance.
 - Editorializing about reader psychology — "people improve the layers they understand",
   "the thing nobody was looking at", what "people" overlook. Cut it.
+- Assuming carryover context the reader doesn't have. The piece references something from
+  the author's session, internal state, or a sibling artifact as if the reader already
+  knows it — "complements the other two skills", "as we set up earlier", "building on the
+  prior doc", "this pairs with the helper we made". A reader who arrives cold has none of
+  that. Either explain the referenced thing well enough to stand alone, or cut the
+  reference. Exception: genuinely well-known things (a named standard, a popular library,
+  a widely cited paper) can be invoked by name without setup.
 
 ### 3. Symmetry and balance
 
@@ -188,6 +195,7 @@ When you have a draft, grep and eyeball for these high-signal markers:
 | "elegant" / "recursively" / "honest" / "candid" | Self-flagging and moralizing |
 | Round numbers with clean ratios | Point-proving figures |
 | Em-dash on most sentences | Dash-as-default-pause |
+| "complements the other..." / "as we set up" / "building on the prior" | Assumed carryover context the cold reader lacks |
 
 ## Common mistakes when applying this skill
 
