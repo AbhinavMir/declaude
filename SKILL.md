@@ -148,14 +148,32 @@ the original covered. Preserve the argument and the evidence.
 
 ### 6. Word and punctuation level
 
-- Overused filler words that signal AI prose when they recur. Not a hard banlist — each is
-  fine once in the right place; the tell is reaching for them by reflex. Watch for:
-  *genuinely*, *honestly*, *caveat*, *harness*, *leverage*, *robust*, *seamless*,
-  *nuanced*, *crucial*, *delve*, *underscore*, *underpin*, *holistic*, *granular*,
-  *meaningful*, *notably*, *importantly*, *fundamentally*, *essentially*. When one shows up,
-  ask whether it carries information or just fills space; if it's filler, cut it or use the
-  plain specific word.
-- "genuine / genuinely" as an emphasis crutch. Cut or replace with something specific.
+- Overused words that signal machine prose when they recur. Not a hard banlist — most are
+  fine once in the right place, and many have correct domain uses (see the don't-over-flag
+  note at the end of this section). The tell is reaching for them by reflex. When one shows
+  up, ask whether it carries information or just fills space; if it's filler, cut it or use
+  the plain specific word.
+  - *Candor/conviction fillers*: genuine, genuinely, honest, honestly, truly, really,
+    clearly, obviously, undeniably, importantly, notably, interestingly, remarkably,
+    fundamentally, essentially, meaningful. If it's true, state it; the adverb adds nothing.
+  - *Inflated verbs*: delve, leverage, harness, utilize, showcase, underscore, underpin,
+    highlight (as a verb), foster, cultivate, unlock, unleash, elevate, empower, orchestrate,
+    streamline, galvanize, transcend, redefine, reinforce, embark, embrace, usher, navigate
+    (figurative), fold in / folded in (when "merge", "add", or "combine" is meant). Prefer
+    use, study, show, support, and the plain commonplace verb over the dressed-up one.
+  - *Inflated adjectives*: crucial, pivotal, vital, key (adjective), robust (loose),
+    seamless, comprehensive, powerful, intricate, nuanced, multifaceted, holistic, granular,
+    profound, prominent, paramount, formidable, meticulous, unparalleled, unmatched,
+    unrivaled, groundbreaking, revolutionary, game-changing, paradigm-shifting, tangible,
+    ubiquitous. State the specific property instead.
+  - *Grand abstractions*: landscape, ecosystem (figurative), realm, tapestry, testament,
+    hallmark, paradigm, synergy, journey, odyssey, nexus, pinnacle, apogee, epitome, facet,
+    spectrum, symphony, panorama, trajectory.
+  - *Filler connectors and openers*: furthermore, moreover, additionally, "it is worth
+    noting that", "it is important to note that", "in today's world". Cut, or use a plain
+    connector.
+  - Treat this as a starting set, not a closed one — new clichés appear; add what you see
+    recurring. (Seeded from the nanxstats/llm-cliches word lists.)
 - Vivid but content-free intensifiers: "apocalypse", "self-inflicted outage waiting for
   the first hiccup", "skyscraper next to huts". Replace with the actual magnitude.
 - Em-dash appositive definitions every time a term is introduced. Vary: use a comma, a
@@ -168,6 +186,21 @@ the original covered. Preserve the argument and the evidence.
 - Stacked concession-then-pivot connectives: "None of this is free, but...". Drop the
   ritual concession or make it carry real content.
 - High em-dash density as the default pause. Use commas, periods, and parentheses too.
+- Copula avoidance — "serves as", "stands as", "acts as" where "is" is meant. Use "is".
+- Present-participle "fake depth" tails: a clause closing on ", highlighting...",
+  ", underscoring...", ", reflecting...", ", showcasing..." that restates the sentence as
+  significance. Cut the tail or make it a real, separate claim.
+- Elegant variation — cycling synonyms for one recurring noun to avoid repeating it
+  ("the model" → "the framework" → "the approach" → "the system" for the same thing).
+  Repeat the one correct term; consistency reads as human here, not as monotony.
+- Negative parallelism as a reflex: "not only X but Y", "it's not X, it's Y". Covered as a
+  reframe in category 2; at the sentence level, just state Y.
+
+**Don't over-flag.** Many words above have correct, non-cliché uses; leave those alone:
+"statistically significant", a literal map/dictionary "key", "vital signs" in clinical
+text, "regression" in the statistical sense, the "shape" of a distribution, "read/write"
+as I/O, "robust" estimator, an actual "spectrum" or "trajectory" in physics. The target is
+reflexive reach-for-the-fancy-word, not the word itself.
 
 ### 7. Thin content under formalism
 
@@ -203,6 +236,10 @@ When you have a draft, grep and eyeball for these high-signal markers:
 | Round numbers with clean ratios | Point-proving figures |
 | Em-dash on most sentences | Dash-as-default-pause |
 | "complements the other..." / "as we set up" / "building on the prior" | Assumed carryover context the cold reader lacks |
+| ", highlighting / underscoring / reflecting ..." sentence tails | Present-participle fake-depth restatement |
+| "serves as" / "stands as" / "acts as" | Copula avoidance — should be "is" |
+| Same referent called model, framework, approach, system in turn | Elegant variation — pick one term |
+| "fold in" / "folded in" / "leverage" / "harness" / "delve" | Dressed-up verb for a commonplace one |
 
 ## Common mistakes when applying this skill
 
